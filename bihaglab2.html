@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Media Usage Survey</title>
+    <link rel="stylesheet" href="style.css" />
+    
+<body>
+
+    <div class="survey-container">
+        <h2>Social Media Usage Survey</h2>
+        <p class="description">Please share your social media habits and preferences with us.</p>
+
+        <form action="https://script.google.com/macros/s/AKfycbzPejvPjaU07uE-YGDTMaxd7t_BCZYwSg_3fZlu789kUILP0FaBZoTFzADkjRPqP64G/exec" method="POST">
+            
+            <!-- BASIC PERSONAL INFORMATION -->
+            <div class="form-group">
+                <label class="section-label" for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="John Doe" required>
+            </div>
+
+            <!-- MULTIPLE-CHOICE QUESTIONS (RADIO BUTTONS) -->
+            <div class="form-group">
+                <label class="section-label">Gender</label>
+                <div class="option-group">
+                    <label class="option-item">
+                        <input type="radio" name="gender" value="Male" required>
+                        Male
+                    </label>
+                    <label class="option-item">
+                        <input type="radio" name="gender" value="Female">
+                        Female
+                    </label>
+                    <label class="option-item">
+                        <input type="radio" name="gender" value="Other">
+                        Other
+                    </label>
+                </div>
+            </div>
+
+            <!-- DROPDOWN MENU (AGE GROUP) -->
+            <div class="form-group">
+                <label class="section-label" for="ageGroup">Age Group</label>
+                <select id="ageGroup" name="ageGroup" required>
+                    <option value="" disabled selected>Select your age group...</option>
+                    <option value="13-17">13-17</option>
+                    <option value="18-24">18-24</option>
+                    <option value="25-34">25-34</option>
+                    <option value="35-44">35-44</option>
+                    <option value="45-54">45-54</option>
+                    <option value="55+">55+</option>
+                </select>
+            </div>
+
+            <!-- CHECKBOX SELECTIONS - SOCIAL MEDIA PLATFORMS -->
+            <div class="form-group">
+                <label class="section-label">Which social media platforms do you use? (Select all that apply)</label>
+                <div class="option-group">
+                    <label class="option-item">
+                        <input type="checkbox" name="platforms" value="Facebook">
+                        Facebook
+                    </label>
+                    <label class="option-item">
+                        <input type="checkbox" name="platforms" value="Instagram">
+                        Instagram
+                    </label>
+                    <label class="option-item">
+                        <input type="checkbox" name="platforms" value="TikTok">
+                        TikTok
+                    </label>
+                    <label class="option-item">
+                        <input type="checkbox" name="platforms" value="Twitter/X">
+                        Twitter (X)
+                    </label>
+                    <label class="option-item">
+                        <input type="checkbox" name="platforms" value="YouTube">
+                        YouTube
+                    </label>
+                    <label class="option-item">
+                        <input type="checkbox" name="platforms" value="Snapchat">
+                        Snapchat
+                    </label>
+                </div>
+            </div>
+
+            <!-- DROPDOWN - MOST USED PLATFORM -->
+            <div class="form-group">
+                <label class="section-label" for="mostUsed">Which platform do you use the MOST daily?</label>
+                <select id="mostUsed" name="mostUsed" required>
+                    <option value="" disabled selected>Choose a platform...</option>
+                    <option value="Facebook">Facebook</option>
+                    <option value="Instagram">Instagram</option>
+                    <option value="TikTok">TikTok</option>
+                    <option value="Twitter/X">Twitter (X)</option>
+                    <option value="YouTube">YouTube</option>
+                    <option value="Snapchat">Snapchat</option>
+                </select>
+            </div>
+
+            <!-- ADDITIONAL FEEDBACK (TEXTAREA) -->
+            <div class="form-group">
+                <label class="section-label" for="comments">Comments & Additional Feedback</label>
+                <textarea id="comments" name="comments" placeholder="Tell us about your social media habits, what features you like, or any other feedback..."></textarea>
+            </div>
+
+            <!-- FORM BUTTONS -->
+            <div class="button-group">
+                <button type="reset">Reset</button>
+                <button type="submit">Submit</button>
+            </div>
+
+        </form>
+    </div>
+
+</body>
+</html>
